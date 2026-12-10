@@ -7,3 +7,4 @@ node_modules/
 *.tfvars.*
 *.log
 .vscode
+.env.example
