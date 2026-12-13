@@ -60,9 +60,9 @@ pipeline {
                 '''
             }
         }
-        */
+        
 
-       
+        /*
         // STEP 3: Uncomment this block (and add DOCKER_CREDS back to environment) after Test Images turns green
         stage('Push to Docker Hub') {
             when {
