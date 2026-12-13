@@ -4,7 +4,7 @@
 
 - `frontend/` – קבצי צד הלקוח (`index.html`, `main.js`, `styles.css`), הגדרת פרוקסי (`nginx.conf`) ו-`Dockerfile` (Nginx)
 - `backend/` – שרת ה-Node.js עם Express, חיבור ל-MongoDB (`db.js`), קבצי החבילות (`package.json`, `package-lock.json`), ו-`Dockerfile`
-- `docker-compose.yml` – מריץ יחד את `frontend`, `backend` ו-`mongo` על רשת פנימית משותפת (עם משתני סביבה מ-`.env`)
+- `docker-compose.yml` – מריץ יחד את `frontend` ו-`backend` על רשת פנימית משותפת, ומתחבר ל-MongoDB Atlas דרך `MONGO_URI` בקובץ `.env`
 
 ## מה נכנס לכאן
 
