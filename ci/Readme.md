@@ -14,4 +14,4 @@
 - **Checkout** – מושך את הקוד מגיט
 - **Build Docker Images** – בונה את האימג'ים של `app/backend` ו-`app/frontend`
 - **Test Images** – מריץ בדיקת תחביר ובדיקת `/health` על ה-backend ומוודא את קבצי ה-frontend ו-`nginx.conf`
-- **Push to Docker Hub** – דוחף את שני האימג'ים לדוקר האב בענף `main` באמצעות אישורי `dockerhub-credentials` בג'נקינס (ללא סיסמאות בקוד)
+- **Push to Docker Hub** – דוחף את שני האימג'ים לדוקר האב באמצעות אישורי `dockerhub-creds` בג'נקינס (ללא סיסמאות בקוד)
