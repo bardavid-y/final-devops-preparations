@@ -11,6 +11,7 @@ pipeline {
         BACKEND_IMAGE  = 'final-dev-backend'
         FRONTEND_IMAGE = 'final-dev-frontend'
         IMAGE_TAG      = "${env.BUILD_NUMBER}"
+        DOCKER_CREDS   = credentials('dockerhub-credentials')
     }
 
     stages {
