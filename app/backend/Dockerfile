@@ -18,3 +18,6 @@ USER node
 
 # 7
 EXPOSE 3000
+
+# 8
+CMD ["node", "app.js"]
